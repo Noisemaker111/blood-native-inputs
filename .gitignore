@@ -1,0 +1,6 @@
+.blood/
+native_inputs
+native-inputs
+__pycache__/
+*.pyc
+/tmp/
